@@ -61,7 +61,7 @@ DCR_CHARMED = 'Charm';
 -- Simplified Chinese localization
 -------------------------------------------------------------------------------
 if ( GetLocale() == "zhCN" ) then
-DCR_VERSION_STRING = "一键驱散 1.9.8.5";
+DCR_VERSION_STRING = "一键驱散 1.9.9";
 BINDING_HEADER_DECURSIVE = "一键驱散";
 
 --start added in Rc4
@@ -169,6 +169,7 @@ DCR_HIDE_LIVELIST   = "隐藏实时列表";
 
 DCR_MUTAT_INJ       = "治愈变异注射";
 DCR_WYV_STING		= "消除翼龙钉刺";
+DCR_RANGE_CHECK    = "根据距离淡化驱散按钮";
 
 DCR_AMOUNT_AFFLIC   = "实时列表显示人数：";
 DCR_BLACK_LENGTH    = "黑名单持续时间(秒)：";
@@ -198,52 +199,71 @@ DCR_OUT_OF_RANGE     = "$t距离太远。$a效果无法被驱除。";
 DCR_IGNORE_STRING    = "忽略$t受到的$a效果。";
 
 DCR_INVISIBLE_LIST = {
-    ["Prowl"]       = "潜伏",
-    ["Stealth"]     = "潜行",
-    ["Shadowmeld"]  = "影遁",
+	["潜伏"] = true,
+	["潜行"] = true,
+	["影遁"] = true,
 }
 
--- this causes the target to be ignored!!!!
+-- causes the target to be ignored
+-- don't use this to avoid dispelling, use DCR_AVOID_LIST
 DCR_IGNORELIST = {
-    ["Banish"]      = "放逐术",
-    ["Phase Shift"] = "相位变换",
+	["放逐术"] = true,
+	["相位变换"] = true,
 };
 
--- ignore this effect
+-- spells you _don't_ want to dispell
+-- don't use this to ignore seeing debuffs, use DCR_SKIP_LIST
+DCR_AVOID_LIST = {
+	["不稳定的法力"] = true,
+	["相位转换"] = true,
+	["外域的恐惧"] = true,
+}
+
+-- ignore this effect, it can still be incidentally dispelled
+-- if you want to avoid dispelling, use DCR_AVOID_LIST
 DCR_SKIP_LIST = {
-    ["Dreamless Sleep"] = "无梦睡眠",
-    ["Greater Dreamless Sleep"] = "强效昏睡",
-    ["Mind Vision"] = "心灵视界",
-    ["Mutating Injection"]  = "变异注射",
-	["Magma Shackles"]      = "熔岩镣铐",
-	["Delusions of Jin'do"] = "金度的欺骗",
-	["Songflower Serenade"] = "风歌夜曲",
-	["Curse of Recklessness"] = "鲁莽诅咒",
-	["Mol'dar's Moxie"] = "摩尔达的勇气",
-	["Fengus' Ferocity"] = "芬古斯的狂暴",
-	["Slip'kik's Savvy"] = "斯里基克的机智",
-	["Songflower Serenade"] = "风歌夜曲",
-	["Wyvern Sting"] = "翼龙钉刺",
-	--["Sanctum Mind Decay"] = "圣心腐朽",
-	["Dreamstate"] = "梦境",
-	["Call of Nightmare"] = "噩梦的召唤",
-	["Icicles"] = "冰柱",
+	["无梦睡眠"] = true,
+	["强效昏睡"] = true,
+	["心灵视界"] = true,
+	["变异注射"] = true,
+	["熔岩镣铐"] = true,
+	["金度的欺骗"] = true,
+	["风歌夜曲"] = true,
+	["鲁莽诅咒"] = true,
+	["摩尔达的勇气"] = true,
+	["芬古斯的狂暴"] = true,
+	["斯里基克的机智"] = true,
+	["翼龙钉刺"] = true,
+	["雷霆之怒"] = true,
+	["风歌夜曲"] = true,
+	["梦境"] = true,
+	["噩梦的召唤"] = true,
+	["毒蘑菇"] = true,
+	["冰柱"] = true,
+	["吸血光环"] = true,
+	["外域的恐惧"] = true,
+	["相位转换"] = true,
 };
 
 -- ignore the effect bassed on the class
 DCR_SKIP_BY_CLASS_LIST = {
     [DCR_CLASS_WARRIOR] = {
-	["Ancient Hysteria"]   = "上古狂乱",
-	["Ignite Mana"]        = "点燃法力",
-	["Tainted Mind"]       = "污浊之魂",
-    };
+	["上古狂乱"] = true,
+	["点燃法力"] = true,
+	["污浊之魂"] = true,
+	["魔鳞诅咒"] = true,
+  };
     [DCR_CLASS_ROGUE] = {
-	["Silence"]            = "沉默",
-	["Ancient Hysteria"]   = "上古狂乱",
-	["Ignite Mana"]        = "点燃法力",
-	["Tainted Mind"]       = "污浊之魂",
-	["Smoke Bomb"]         = "烟雾弹",
-	["Screams of the Past"] = "往日的尖啸",
-    };
+	["沉默"] = true,
+	["上古狂乱"] = true,
+	["点燃法力"] = true,
+	["污浊之魂"] = true,
+	["烟雾弹"] = true,
+	["往日的尖啸"] = true,
+	["魔鳞诅咒"] = true,
+  };
+	[DCR_CLASS_WARLOCK] = {
+    ["裂隙纠缠"] = true,
+  };
 };
 end

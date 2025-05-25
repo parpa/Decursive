@@ -5,26 +5,26 @@
  Decursive 1.9.4 is in public domain ( www.quutar.com )
  
  License:
-	This program is free software; you can redistribute it and/or
-	modify it under the terms of the GNU General Public License
-	as published by the Free Software Foundation; either version 2
-	of the License, or (at your option) any later version.
+  This program is free software; you can redistribute it and/or
+  modify it under the terms of the GNU General Public License
+  as published by the Free Software Foundation; either version 2
+  of the License, or (at your option) any later version.
 
-	This program is distributed in the hope that it will be useful,
-	but WITHOUT ANY WARRANTY; without even the implied warranty of
-	MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-	GNU General Public License for more details.
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
  
-	You should have received a copy of the GNU General Public License
-	along with this program; if not, write to the Free Software
-	Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+  You should have received a copy of the GNU General Public License
+  along with this program; if not, write to the Free Software
+  Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 --]]
 
 -------------------------------------------------------------------------------
 -- the constants for the mod (non localized)
 -------------------------------------------------------------------------------
-DCR_VERSION_STRING = "一键驱散 1.9.8.5";
-BINDING_HEADER_DECURSIVE = "一键驱散";
+DCR_VERSION_STRING = "Decursive 1.9.9";
+BINDING_HEADER_DECURSIVE = "Decursive";
 
 DCR_MACRO_COMMAND  = "/decursive";
 DCR_MACRO_SHOW     = "/dcrshow";
@@ -41,7 +41,7 @@ DCR_MACRO_SKADD    = "/dcrskadd";
 DCR_MACRO_SKCLEAR  = "/dcrskclear";
 DCR_MACRO_SKLIST   = "/dcrsklist";
 DCR_MACRO_SKSHOW   = "/dcrskshow";
-DCR_MACRO_DEBUG	   = "/dcrdebug";
+DCR_MACRO_DEBUG     = "/dcrdebug";
 
 -- DO NOT TRANSLATE, THOSE ARE ALWAYS ENGLISH
 DCR_CLASS_DRUID   = 'DRUID';
@@ -77,31 +77,31 @@ DCR_LOC_CLASS_SHAMAN  = 'Shaman';
 DCR_LOC_CLASS_WARLOCK = 'Warlock';
 DCR_LOC_CLASS_WARRIOR = 'Warrior';
 
-DCR_STR_OTHER	    = 'Other';
-DCR_STR_ANCHOR	    = 'Anchor';
-DCR_STR_OPTIONS	    = 'Options';
-DCR_STR_CLOSE	    = 'Close';
+DCR_STR_OTHER      = 'Other';
+DCR_STR_ANCHOR      = 'Anchor';
+DCR_STR_OPTIONS      = 'Options';
+DCR_STR_CLOSE      = 'Close';
 DCR_STR_DCR_PRIO    = 'Decursive Priority';
 DCR_STR_DCR_SKIP    = 'Decursive Skip';
 DCR_STR_QUICK_POP   = 'Quickly Populate';
-DCR_STR_POP	    = 'Populate List';
-DCR_STR_GROUP	    = 'Group ';
+DCR_STR_POP      = 'Populate List';
+DCR_STR_GROUP      = 'Group ';
 
-DCR_STR_NOMANA	    = 'Not Enough Mana!';
+DCR_STR_NOMANA      = 'Not Enough Mana!';
 DCR_STR_UNUSABLE    = 'Impossible to decurse now!';
 DCR_STR_NEED_CURE_ACTION_IN_BARS = 'Decursive was unable to find any curing spell in one of your action bars. Decursive needs this to check the mana...';
 
 
-DCR_UP		    = 'UP';
-DCR_DOWN	    = 'DOWN';
+DCR_UP        = 'UP';
+DCR_DOWN      = 'DOWN';
 
 DCR_PRIORITY_SHOW   = 'P';
-DCR_POPULATE	    = 'P';
-DCR_SKIP_SHOW	    = 'S';
-DCR_ANCHOR_SHOW	    = 'A';
-DCR_OPTION_SHOW	    = 'O';
-DCR_CLEAR_PRIO	    = 'C';
-DCR_CLEAR_SKIP	    = 'C';
+DCR_POPULATE      = 'P';
+DCR_SKIP_SHOW      = 'S';
+DCR_ANCHOR_SHOW      = 'A';
+DCR_OPTION_SHOW      = 'O';
+DCR_CLEAR_PRIO      = 'C';
+DCR_CLEAR_SKIP      = 'C';
 
 
 --end added in Rc4
@@ -155,8 +155,8 @@ DCR_SKIP_OPT_STR   = "Decursive Options Menu";
 DCR_POPULATE_LIST  = "Quickly populate the Decursive list";
 DCR_RREMOVE_ID     = "Remove this player";
 DCR_HIDE_MAIN      = "Hide Decursive Window";
-DCR_SHOW_MSG	   = "To show Decursive's frame, type /dcrshow";
-DCR_IS_HERE_MSG	   = "Decursive is now initialized, remember to check the options";
+DCR_SHOW_MSG     = "To show Decursive's frame, type /dcrshow";
+DCR_IS_HERE_MSG     = "Decursive is now initialized, remember to check the options";
 
 DCR_PRINT_CHATFRAME = "Print messages in default chat";
 DCR_PRINT_CUSTOM    = "Print messages in the window";
@@ -168,7 +168,8 @@ DCR_TIE_LIVELIST    = "Tie live-list visibility to DCR window";
 DCR_HIDE_LIVELIST   = "Hide the live-list";
 
 DCR_MUTAT_INJ       = "Cure Mutating Injection";
-DCR_WYV_STING		= "Abolish Wyvern Sting";
+DCR_WYV_STING    = "Abolish Wyvern Sting";
+DCR_RANGE_CHECK    = "Fade decurse buttons based on range";
 
 DCR_AMOUNT_AFFLIC   = "The amount of afflicted to show : ";
 DCR_BLACK_LENGTH    = "Seconds on the blacklist : ";
@@ -178,11 +179,11 @@ DCR_BEST_SPELL      = "Always use the highest spell rank.";
 DCR_RANDOM_ORDER    = "Cure in a random order";
 DCR_CURE_PETS       = "Scan and cure pets";
 DCR_IGNORE_STEALTH  = "Ignore Stealthed Units";
-DCR_PLAY_SOUND	    = "Play a sound when there is someone to cure";
+DCR_PLAY_SOUND      = "Play a sound when there is someone to cure";
 DCR_ANCHOR          = "Decursive Text Anchor";
 DCR_CHECK_RANGE     = "Check for range";
 DCR_DONOT_BL_PRIO   = "Don't blacklist priority list names";
-DCR_CHOOSE_CURE	    = "Cure:";
+DCR_CHOOSE_CURE      = "Cure:";
 
 
 -- $s is spell name
@@ -198,52 +199,70 @@ DCR_OUT_OF_RANGE     = "$t is out of range and should be cured of $a!";
 DCR_IGNORE_STRING    = "$a found on $t... ignoring";
 
 DCR_INVISIBLE_LIST = {
-    ["Prowl"]       = true,
-    ["Stealth"]     = true,
-    ["Shadowmeld"]  = true,
+  ["Prowl"]       = true,
+  ["Stealth"]     = true,
+  ["Shadowmeld"]  = true,
 }
 
--- this causes the target to be ignored!!!!
+-- causes the target to be ignored
+-- don't use this to avoid dispelling, use DCR_AVOID_LIST
 DCR_IGNORELIST = {
-    ["Banish"]      = true,
-    ["Phase Shift"] = true,
+  ["Banish"]      = true,
+  ["Phase Shift"] = true,
 };
 
--- ignore this effect
+-- spells you _don't_ want to dispell
+-- don't use this to ignore seeing debuffs, use DCR_SKIP_LIST
+DCR_AVOID_LIST = {
+  ["Unstable Mana"] = true,
+--  ["Phase Shifted"] = true,
+  -- ["Doom of Outland"] = true,
+  ["Dread of Outland"] = true,
+}
+
+-- ignore this effect, it can still be incidentally dispelled
+-- if you want to avoid dispelling, use DCR_AVOID_LIST
 DCR_SKIP_LIST = {
-    ["Dreamless Sleep"] = true,
-    ["Greater Dreamless Sleep"] = true,
-    ["Mind Vision"] = true,
-    ["Mutating Injection"]  = true,
-	["Magma Shackles"]      = true,
-	["Delusions of Jin'do"] = true,
-	["Songflower Serenade"] = true,
-	["Curse of Recklessness"] = true,
-	["Mol'dar's Moxie"] = true,
-	["Fengus' Ferocity"] = true,
-	["Slip'kik's Savvy"] = true,
-	["Songflower Serenade"] = true,
-	["Wyvern Sting"] = true,
-	--["Sanctum Mind Decay"] = true,
-	["Dreamstate"] = true,
-	["Call of Nightmare"] = true,
-	["Icicles"] = true,
+  ["Dreamless Sleep"] = true,
+  ["Greater Dreamless Sleep"] = true,
+  ["Mind Vision"] = true,
+  ["Mutating Injection"]  = true,
+  ["Magma Shackles"]      = true,
+  ["Delusions of Jin'do"] = true,
+  ["Songflower Serenade"] = true,
+  ["Curse of Recklessness"] = true,
+  ["Mol'dar's Moxie"] = true,
+  ["Fengus' Ferocity"] = true,
+  ["Slip'kik's Savvy"] = true,
+  ["Wyvern Sting"] = true,
+  ["Thunderfury"] = true,
+  ["Songflower Serenade"] = true,
+  --["Sanctum Mind Decay"] = true,
+  ["Call of Nightmare"] = true,
+  ["Poison Mushroom"] = true,
+  ["Icicles"] = true,
+  ["Vampiric Aura"] = true,
+  ["Phase Shifted"] = true,
 };
 
 -- ignore the effect bassed on the class
 DCR_SKIP_BY_CLASS_LIST = {
-    [DCR_CLASS_WARRIOR] = {
-	["Ancient Hysteria"]   = true,
-	["Ignite Mana"]        = true,
-	["Tainted Mind"]       = true,
-    };
-    [DCR_CLASS_ROGUE] = {
-	["Silence"]            = true;
-	["Ancient Hysteria"]   = true,
-	["Ignite Mana"]        = true,
-	["Tainted Mind"]       = true,
-	["Smoke Bomb"]         = true,
-	["Screams of the Past"] = true,
-    };
+  [DCR_CLASS_WARRIOR] = {
+    ["Ancient Hysteria"]   = true,
+    ["Ignite Mana"]        = true,
+    ["Tainted Mind"]       = true,
+    ["Curse of Manascale"] = true,
+  };
+  [DCR_CLASS_ROGUE] = {
+    ["Silence"]             = true,
+    ["Ancient Hysteria"]    = true,
+    ["Ignite Mana"]         = true,
+    ["Tainted Mind"]        = true,
+    ["Smoke Bomb"]          = true,
+    ["Screams of the Past"] = true,
+    ["Curse of Manascale"]  = true,
+  };
+  [DCR_CLASS_WARLOCK] = {
+    ["Rift Entanglement"] = true,
+  };
 };
-
