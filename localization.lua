@@ -23,7 +23,8 @@
 -------------------------------------------------------------------------------
 -- the constants for the mod (non localized)
 -------------------------------------------------------------------------------
-DCR_VERSION_STRING = "Decursive 1.9.9";
+local ver = GetAddOnMetadata("Decursive", "Version");
+DCR_VERSION_STRING = "Decursive " .. ver;
 BINDING_HEADER_DECURSIVE = "Decursive";
 
 DCR_MACRO_COMMAND  = "/decursive";
@@ -42,6 +43,8 @@ DCR_MACRO_SKCLEAR  = "/dcrskclear";
 DCR_MACRO_SKLIST   = "/dcrsklist";
 DCR_MACRO_SKSHOW   = "/dcrskshow";
 DCR_MACRO_DEBUG     = "/dcrdebug";
+
+DCR_MACRO_VERSION    = "/dcrversion";
 
 -- DO NOT TRANSLATE, THOSE ARE ALWAYS ENGLISH
 DCR_CLASS_DRUID   = 'DRUID';
