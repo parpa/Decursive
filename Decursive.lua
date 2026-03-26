@@ -268,8 +268,51 @@ function Dcr_Toggle_debug_bis() --{{{
   end
 end --}}}
 
-function MakePlayerName (name) --{{{
-  return "|cFFFFAA22|Hplayer:" .. name .. "|h" .. string.upper(name) .. "|h|r";
+local function Dcr_GetClassColorCode(class) --{{{
+  if (class and RAID_CLASS_COLORS and RAID_CLASS_COLORS[class]) then
+    local color = RAID_CLASS_COLORS[class];
+    return string.format("|cFF%02X%02X%02X", color.r * 255, color.g * 255, color.b * 255);
+  end
+
+  return "|cFFFFAA22";
+end --}}}
+
+local function Dcr_GetUnitClassForName(name, unit) --{{{
+  if (unit and UnitExists(unit)) then
+    local _, class = UnitClass(unit);
+    if (class) then
+      return class;
+    end
+  end
+
+  if (name and Dcr_NameToUnit) then
+    local namedUnit = Dcr_NameToUnit(name);
+    if (namedUnit and UnitExists(namedUnit)) then
+      local _, class = UnitClass(namedUnit);
+      if (class) then
+        return class;
+      end
+    end
+  end
+end --}}}
+
+local function Dcr_FormatPlayerName(name, unit, withLink) --{{{
+  if (not name or name == "") then
+    return "";
+  end
+
+  local color = Dcr_GetClassColorCode(Dcr_GetUnitClassForName(name, unit));
+  local displayName = string.upper(name);
+
+  if (withLink) then
+    return color .. "|Hplayer:" .. name .. "|h" .. displayName .. "|h|r";
+  end
+
+  return color .. displayName .. "|r";
+end --}}}
+
+function MakePlayerName (name, unit) --{{{
+  return Dcr_FormatPlayerName(name, unit, true);
 end --}}}
 
 function MakeAfflictionName (name) --{{{
@@ -710,7 +753,7 @@ function Dcr_PriorityListEntryTemplate_OnUpdate() --{{{
         name = Dcr_Saved.SkipList[id];
       end
       if (name) then
-        NameText:SetText(id.." - "..name);
+        NameText:SetText(id.." - "..Dcr_FormatPlayerName(name, nil, false));
       else
         NameText:SetText("Error - ID Invalid!");
       end
@@ -1081,7 +1124,7 @@ function Dcr_UpdateLiveDisplay( Index, Unit, debuff_params) --{{{
     getglobal(baseFrame..Index.."DebuffCount"):SetText("");
   end
 
-  getglobal(baseFrame..Index.."Name"):SetText(MakePlayerName((UnitName(Unit))));
+  getglobal(baseFrame..Index.."Name"):SetText(MakePlayerName((UnitName(Unit)), Unit));
 
   getglobal(baseFrame..Index.."Type"):SetText(MakeAfflictionName(debuff_params.debuff_type));
 
@@ -2823,5 +2866,4 @@ function Dcr_Cast_CureSpell( spellID, Unit, AfflictionType, ClearCurrentTarget) 
 end --}}}
 -- }}}
 -------------------------------------------------------------------------------
-
 
