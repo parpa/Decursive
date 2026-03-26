@@ -1,5 +1,5 @@
 <Bindings>
-<!--
+	<!--
  Decursive (v 1.9.8) add-on for World of Warcraft UI
  Copyright (C) 2006 Archarodim ( http://www.2072productions.com/?to=decursive-continued.txt )
  This is the continued work of the original Decursive (v1.9.4) by Quu
@@ -22,36 +22,36 @@
 -->
 
 	<Binding name="DCRCLEAN" header="DECURSIVE">
-			Dcr_Clean();
+		Dcr_Clean();
 	</Binding>
 	<Binding name="DCRSHOW">
-			Dcr_Hide(false);
+		Dcr_Hide(false);
 	</Binding>
 	<Binding name="DCROPTION">
-			Dcr_ShowHideOptionsUI();
+		Dcr_ShowHideOptionsUI();
 	</Binding>
 	<Binding name="DCRPRADD">
-			Dcr_AddTargetToPriorityList();
+		Dcr_AddTargetToPriorityList();
 	</Binding>
 	<Binding name="DCRPRCLEAR">
-			Dcr_ClearPriorityList();
+		Dcr_ClearPriorityList();
 	</Binding>
 	<Binding name="DCRPRLIST">
-			Dcr_PrintPriorityList();
+		Dcr_PrintPriorityList();
 	</Binding>
 	<Binding name="DCRPRSHOW">
-			Dcr_ShowHidePriorityListUI();
+		Dcr_ShowHidePriorityListUI();
 	</Binding>
 	<Binding name="DCRSKADD">
-			Dcr_AddTargetToSkipList();
+		Dcr_AddTargetToSkipList();
 	</Binding>
 	<Binding name="DCRSKCLEAR">
-			Dcr_ClearSkipList();
+		Dcr_ClearSkipList();
 	</Binding>
 	<Binding name="DCRSKLIST">
-			Dcr_PrintSkipList();
+		Dcr_PrintSkipList();
 	</Binding>
 	<Binding name="DCRSKSHOW">
-			Dcr_ShowHideSkipListUI();
+		Dcr_ShowHideSkipListUI();
 	</Binding>
 </Bindings>
